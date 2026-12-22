@@ -224,11 +224,11 @@ def field_kit() -> str:
 # dark-only too, so a light variant here would be the odd one out.
 LINKS = [
     ("bugsnaps", "BugSnaps", "offensive security", BLUE),
-    ("myrecon", "MyRecon", "OSINT platform", GREEN),
+    ("myrecon", "MyOSINT", "OSINT platform", GREEN),
     ("hackerone", "HackerOne", "4ryanwalia", "#f59e0b"),
     ("instagram", "Instagram", "4ryanwalia", "#e4405f"),
     ("spotify", "Spotify", "now playing", "#1db954"),
-    ("googleplay", "Google Play", "MyRecon", "#9aabc4"),
+    ("googleplay", "Google Play", "MyOSINT", "#9aabc4"),
     ("email", "hire me", "aryan@bugsnaps.in", BLUE),
     ("sponsor", "Sponsor", "GitHub Sponsors", "#ea4aaa"),
     ("coffee", "Buy me a coffee", "buymeacoffee.com", "#ffdd00"),

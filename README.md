@@ -30,7 +30,7 @@ practice. Application and infrastructure testing against the OWASP methodology,
 for growing businesses that need findings their developers can actually act on
 rather than a PDF of raw scanner output.
 
-**[MyRecon](https://www.myrecon.xyz)** — an OSINT platform that came out of the day
+**[MyOSINT](https://www.myosintapp.com)** (formerly MyRecon) — an OSINT platform that came out of the day
 job. Username sweeps across 100+ platforms, email breach exposure, and domain,
 DNS and IP investigation. On the web, on Google Play, and backed by a breach
 archive that updates daily. Passwords are hashed in your browser, so they never
@@ -41,7 +41,7 @@ leave your device.
 </p>
 
 I take on application and infrastructure security work, plus
-[footprint removal](https://www.myrecon.xyz/services.html) for people who need
+[footprint removal](https://www.myosintapp.com/services.html) for people who need
 their personal data off the open web.
 
 <p align="center">
@@ -58,13 +58,13 @@ that isn't real, tell me and I'll measure it.
 
 <p align="center">
   <a href="https://bugsnaps.in"><img src="./assets/link-bugsnaps.svg" height="38" alt="BugSnaps: offensive security"></a>
-  <a href="https://www.myrecon.xyz"><img src="./assets/link-myrecon.svg" height="38" alt="MyRecon: OSINT platform"></a>
+  <a href="https://www.myosintapp.com"><img src="./assets/link-myrecon.svg" height="38" alt="MyOSINT: OSINT platform"></a>
   <a href="https://hackerone.com/4ryanwalia"><img src="./assets/link-hackerone.svg" height="38" alt="HackerOne: 4ryanwalia"></a>
 </p>
 <p align="center">
   <a href="https://www.instagram.com/4ryanwalia"><img src="./assets/link-instagram.svg" height="38" alt="Instagram: 4ryanwalia"></a>
   <a href="https://open.spotify.com/user/31zbuvzhd6mp2cjl3zeed7x2bamu"><img src="./assets/link-spotify.svg" height="38" alt="Spotify: now playing"></a>
-  <a href="https://play.google.com/store/apps/details?id=makeme.aryan.makeme"><img src="./assets/link-googleplay.svg" height="38" alt="Google Play: MyRecon"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.Myrecon.osint&amp;referrer=utm_source%3Dgithub.com%26utm_medium%3Dreferral%26utm_campaign%3Dprofile_readme"><img src="./assets/link-googleplay.svg" height="38" alt="Google Play: MyOSINT"></a>
 </p>
 
 <p align="center">
